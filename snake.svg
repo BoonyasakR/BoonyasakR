@@ -389,7 +389,7 @@
 <rect x="844" y="149" width="12" height="12" rx="3" fill="#ffca83" style="animation-name:b321"/>
 <rect x="860" y="53" width="12" height="12" rx="3" fill="#ffca83" style="animation-name:b328"/>
 <rect x="860" y="69" width="12" height="12" rx="3" fill="#b74a20" style="animation-name:b327"/>
-<rect x="860" y="85" width="12" height="12" rx="3" fill="#b74a20" style="animation-name:b326"/></g>
+<rect x="860" y="85" width="12" height="12" rx="3" fill="#ff934e" style="animation-name:b326"/></g>
 <g id="snake" clip-path="url(#screen)"><g><animateMotion dur="34.2s" begin="0.9s" rotate="auto" repeatCount="indefinite"><mpath xlink:href="#route"/></animateMotion><rect x="-3.85" y="-3.85" width="7.7" height="7.7" rx="4" fill="#ff742e" stroke="#ffba7b" stroke-width="1.5"/></g>
 <g><animateMotion dur="34.2s" begin="0.8s" rotate="auto" repeatCount="indefinite"><mpath xlink:href="#route"/></animateMotion><rect x="-4.2" y="-4.2" width="8.4" height="8.4" rx="4" fill="#161616" stroke="#ffba7b" stroke-width="1.5"/></g>
 <g><animateMotion dur="34.2s" begin="0.7s" rotate="auto" repeatCount="indefinite"><mpath xlink:href="#route"/></animateMotion><rect x="-4.550000000000001" y="-4.550000000000001" width="9.100000000000001" height="9.100000000000001" rx="4" fill="#161616" stroke="#ffba7b" stroke-width="1.5"/></g>
