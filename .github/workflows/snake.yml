@@ -1,0 +1,44 @@
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: '23 18 * * *' # 01:23 in Bangkok
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/snake.mjs
+      - .github/workflows/snake.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-snake
+  cancel-in-progress: false
+
+jobs:
+  render:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Draw the public contribution calendar
+        run: node scripts/snake.mjs
+      - name: Update the SVG only on the snake branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          endpoint="repos/$GITHUB_REPOSITORY/contents/snake.svg"
+          current=$(gh api "$endpoint?ref=snake" --jq .sha)
+          if [[ "$(git hash-object snake.svg)" == "$current" ]]; then
+            echo "Calendar is already up to date."
+            exit 0
+          fi
+          gh api --method PUT "$endpoint" -f branch=snake -f sha="$current" \
+            -f message="Refresh the contribution snake" \
+            -f content="$(base64 -w 0 snake.svg)" --silent

@@ -74,6 +74,8 @@ I’ve participated in **SPARK HACK**, **OIC Hackathon** and **Hackathon BKK**. 
 
 <div align="center">
 
+  <img src="https://raw.githubusercontent.com/BoonyasakR/BoonyasakR/snake/snake.svg" width="100%" alt="Orange and black snake eating my GitHub contribution squares"/>
+
   <img src="https://streak-stats.demolab.com?user=BoonyasakR&hide_border=true&background=f4f1ea&ring=ff5a1f&fire=ff5a1f&currStreakNum=1a1a1a&sideNums=1a1a1a&currStreakLabel=ff5a1f&sideLabels=1a1a1a&dates=1a1a1a&stroke=1a1a1a" alt="GitHub contribution streak" />
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=BoonyasakR&bg_color=f4f1ea&color=1a1a1a&line=ff5a1f&point=1a1a1a&area_color=ff5a1f&title_color=1a1a1a&hide_border=true&area=true" width="100%" alt="GitHub contribution graph" />
 </div>
