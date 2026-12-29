@@ -58,14 +58,14 @@ I’ve participated in **SPARK HACK**, **OIC Hackathon** and **Hackathon BKK**. 
 <a name="projects"></a>
 <p><img src="assets/theme/h3-ink.svg" width="100%" alt="03 · Featured projects"/></p>
 
-| Project | What you can try |
+| Project | What it does |
 | :--- | :--- |
-| [**Reef Cycle**](https://github.com/BoonyasakR/Spark-hack-Prototype) | Explore a 3D model of an artificial reef block made from marine waste and chitosan. Built with Three.js for SPARK HACK. |
-| [**PinMe**](https://github.com/BoonyasakR/pinme-cp252) | Choose a search radius, find nearby places and arrange them into a one-day trip. |
-| [**TrustScan**](https://github.com/BoonyasakR/trustscan) | Walk through a simulated ThaiD sign-in, then create and revoke a digital power of attorney. |
-| [**Movie Recommender**](https://github.com/BoonyasakR/project-recommentmovie-data) | Mark movies as watched or liked and see how those connections change your Neo4j recommendations. |
-| [**Pill Anomaly Detection**](https://github.com/BoonyasakR/project-ai-pill) | Compare how PatchCore and PaDiM locate visual defects after training on images of normal pills. |
-| [**ProjectSE**](https://github.com/BoonyasakR/ProjectSE) | Scan a QR code on a bottle, log how much you used and see the remaining stock update. |
+| [**Reef Cycle**](https://github.com/BoonyasakR/Spark-hack-Prototype)<br><sub>Three.js</sub> | A 3D prototype for SPARK HACK that shows how marine waste and chitosan could form an artificial reef block. |
+| [**PinMe**](https://github.com/BoonyasakR/pinme-cp252)<br><sub>Node.js · JavaScript</sub> | Find places within a chosen radius, filter by category and schedule stops for a day trip. |
+| [**TrustScan**](https://github.com/BoonyasakR/trustscan)<br><sub>JavaScript · Docker</sub> | A prototype for issuing and revoking digital powers of attorney, with a simulated ThaiD login for testing. |
+| [**Movie Recommender**](https://github.com/BoonyasakR/project-recommentmovie-data)<br><sub>Neo4j · Express</sub> | A graph connects viewers to films they’ve watched or liked. Those connections shape the next set of recommendations. |
+| [**Pill Anomaly Detection**](https://github.com/BoonyasakR/project-ai-pill)<br><sub>PatchCore · PaDiM</sub> | A computer vision experiment that trains two models on defect-free images, then compares how well they locate flaws on pills. |
+| [**Lab Inventory**](https://github.com/BoonyasakR/ProjectSE)<br><sub>Next.js · Supabase</sub> | Scan a bottle’s QR code and enter the amount used. The app updates the remaining stock immediately. |
 
 <p align="center"><img src="assets/theme/divider-ink.svg" width="100%" alt=""/></p>
 
