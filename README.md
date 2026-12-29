@@ -23,18 +23,20 @@
 
 <p><img src="assets/theme/h1-ink.svg" width="100%" alt="01 · About me"/></p>
 
-**สวัสดีครับ ผมบุญยศักดิ์ 👋** I study Computer Science at **Srinakharinwirot University** in Bangkok.
+**สวัสดีครับ ผมบุญยศักดิ์ 👋** I’m Boonyasak, a Computer Science student at **Srinakharinwirot University** in Bangkok. I focus on **full-stack development** and **applied AI**.
 
-My favorite part of a project is the first working demo. With [PinMe](https://github.com/BoonyasakR/pinme-cp252), that means turning a handful of nearby places into a day trip. With [Reef Cycle](https://github.com/BoonyasakR/Spark-hack-Prototype), it means getting a reef block on screen in 3D.
+I like the questions that come up after the first demo. What happens when two people scan the same bottle and update its stock at once? Can a model trained only on defect-free images spot a flaw it’s never seen? Those questions shaped [Lab Inventory](https://github.com/BoonyasakR/ProjectSE) and [AI Pill Anomaly Detection](https://github.com/BoonyasakR/project-ai-pill).
 
-I’ve participated in **SPARK HACK**, **OIC Hackathon** and **Hackathon BKK**. Lately I’ve been exploring computer vision and mobile apps.
+I’ve also participated in **SPARK HACK**, **OIC Hackathon** and **Hackathon BKK**.
 
 <details>
 <summary><b>อ่านเป็นภาษาไทย</b></summary>
 
-ผมเรียนวิทยาการคอมพิวเตอร์ที่ มศว ครับ ช่วงที่ผมชอบที่สุดตอนทำโปรเจกต์คือตอนที่เดโมแรกเริ่มใช้งานได้ อย่าง PinMe ที่ลองเลือกสถานที่ใกล้ตัวมาจัดเป็นทริปหนึ่งวัน หรือ Reef Cycle ที่ได้เห็นโมเดลปะการังเทียมแบบ 3 มิติบนหน้าเว็บ
+ผมเรียนวิทยาการคอมพิวเตอร์ที่ มศว ครับ สนใจงานพัฒนาเว็บทั้งฝั่งหน้าบ้านและหลังบ้าน รวมถึงการนำ AI มาแก้ปัญหาจริง
 
-ผมเคยเข้าร่วม SPARK HACK, OIC Hackathon และ Hackathon BKK ช่วงนี้สนใจการทำแอปมือถือและการใช้คอมพิวเตอร์ช่วยหาจุดผิดปกติในภาพครับ
+ผมชอบคำถามที่ตามมาหลังจากทำเดโมแรกเสร็จ อย่างใน Lab Inventory ถ้าคนสองคนสแกนขวดเดียวกันแล้วตัดสต็อกพร้อมกัน ระบบจะเก็บยอดให้ถูกต้องได้ยังไง ส่วนในโปรเจกต์ AI ผมลองดูว่าโมเดลที่เรียนรู้จากภาพยาเม็ดปกติอย่างเดียวจะหาตำหนิที่ไม่เคยเห็นได้แค่ไหน
+
+ผมเคยเข้าร่วม SPARK HACK, OIC Hackathon และ Hackathon BKK ครับ
 
 </details>
 
@@ -60,18 +62,18 @@ I’ve participated in **SPARK HACK**, **OIC Hackathon** and **Hackathon BKK**. 
 
 | Project | What it does |
 | :--- | :--- |
-| [**ลดเลย · LodLoei**](https://github.com/BoonyasakR/hackaton-bkk)<br><sub>React · Vitest</sub> | A Bangkok food waste prototype. Shops list surplus meals, customers reserve them for QR pickup, and city staff review district reports. |
-| [**Pill Anomaly Detection**](https://github.com/BoonyasakR/project-ai-pill)<br><sub>PatchCore · PaDiM</sub> | Can a model spot defects after training only on normal images? On the MVTec Pill test set, PatchCore scored **0.950 image AUROC** versus **0.917** for PaDiM. |
-| [**Tutor Scheduler**](https://github.com/BoonyasakR/CP213_165_LearnAndroid/tree/main/Project/Tutuor-app)<br><sub>Flutter · Firebase</sub> | Tutors set their weekly availability. Admins can then find someone who teaches the right subject and is free at the requested time. |
-| [**Reef Cycle**](https://github.com/BoonyasakR/Spark-hack-Prototype)<br><sub>Three.js</sub> | Explore a 3D design for an artificial reef block made from marine waste and chitosan. Built for SPARK HACK. |
-| [**Lab Inventory**](https://github.com/BoonyasakR/ProjectSE)<br><sub>Next.js · Supabase</sub> | Scan a bottle’s QR code and log the amount used. The app updates the remaining stock immediately. |
-| [**PinMe**](https://github.com/BoonyasakR/pinme-cp252)<br><sub>Node.js · JavaScript</sub> | Find nearby places, filter by category and schedule stops for a day trip. |
+| [**Lab Inventory**](https://github.com/BoonyasakR/ProjectSE)<br>`Next.js` `TypeScript` `Supabase` | Tracks stock by QR code. [Database tests](https://github.com/BoonyasakR/ProjectSE/blob/main/tests/use.test.ts) cover simultaneous withdrawals and duplicate submissions, so the same request only counts once. |
+| [**AI Pill Anomaly Detection**](https://github.com/BoonyasakR/project-ai-pill)<br>`Python` `PatchCore` `PaDiM` | Locates defects after training on normal images alone. On the [MVTec Pill test set](https://github.com/BoonyasakR/project-ai-pill#results), PatchCore achieved an image AUROC of **0.950** versus **0.917** for PaDiM. |
+| [**ลดเลย · LodLoei**](https://github.com/BoonyasakR/hackaton-bkk)<br>`React` `Vitest` | A Bangkok food waste prototype. Shops list surplus meals, customers reserve them for QR pickup, and city staff review district reports. |
+| [**PinMe**](https://github.com/BoonyasakR/pinme-cp252)<br>`Node.js` `Jest` `Playwright` | Finds nearby places and flags overlapping stops in a day trip. The search falls back to local data when the external API is unavailable. |
+| [**Tutor Scheduler**](https://github.com/BoonyasakR/CP213_165_LearnAndroid/tree/main/Project/Tutuor-app)<br>`Flutter` `Firebase` | Tutors publish their weekly availability. Admins filter by subject and time slot to find a match. |
+| [**Movie Recommender**](https://github.com/BoonyasakR/movie-recommendation-system)<br>`Neo4j` `Express` `Docker` | Connects viewers with films they’ve watched or liked in a graph. Compare personalized picks with recommendations by genre or popularity. |
 
 <details>
 <summary><b>More projects</b></summary>
 
+- [**Reef Cycle**](https://github.com/BoonyasakR/Spark-hack-Prototype) · A Three.js model of an artificial reef block designed for SPARK HACK.
 - [**TrustScan**](https://github.com/BoonyasakR/trustscan) · A digital power of attorney prototype with simulated ThaiD sign-in.
-- [**Movie Recommender**](https://github.com/BoonyasakR/project-recommentmovie-data) · A Neo4j app that recommends films based on what viewers watch and like.
 
 </details>
 
