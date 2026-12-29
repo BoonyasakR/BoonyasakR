@@ -60,12 +60,20 @@ I’ve participated in **SPARK HACK**, **OIC Hackathon** and **Hackathon BKK**. 
 
 | Project | What it does |
 | :--- | :--- |
-| [**Reef Cycle**](https://github.com/BoonyasakR/Spark-hack-Prototype)<br><sub>Three.js</sub> | A 3D prototype for SPARK HACK that shows how marine waste and chitosan could form an artificial reef block. |
-| [**PinMe**](https://github.com/BoonyasakR/pinme-cp252)<br><sub>Node.js · JavaScript</sub> | Find places within a chosen radius, filter by category and schedule stops for a day trip. |
-| [**TrustScan**](https://github.com/BoonyasakR/trustscan)<br><sub>JavaScript · Docker</sub> | A prototype for issuing and revoking digital powers of attorney, with a simulated ThaiD login for testing. |
-| [**Movie Recommender**](https://github.com/BoonyasakR/project-recommentmovie-data)<br><sub>Neo4j · Express</sub> | A graph connects viewers to films they’ve watched or liked. Those connections shape the next set of recommendations. |
-| [**Pill Anomaly Detection**](https://github.com/BoonyasakR/project-ai-pill)<br><sub>PatchCore · PaDiM</sub> | A computer vision experiment that trains two models on defect-free images, then compares how well they locate flaws on pills. |
-| [**Lab Inventory**](https://github.com/BoonyasakR/ProjectSE)<br><sub>Next.js · Supabase</sub> | Scan a bottle’s QR code and enter the amount used. The app updates the remaining stock immediately. |
+| [**ลดเลย · LodLoei**](https://github.com/BoonyasakR/hackaton-bkk)<br><sub>React · Vitest</sub> | A Bangkok food waste prototype. Shops list surplus meals, customers reserve them for QR pickup, and city staff review district reports. |
+| [**Pill Anomaly Detection**](https://github.com/BoonyasakR/project-ai-pill)<br><sub>PatchCore · PaDiM</sub> | Can a model spot defects after training only on normal images? On the MVTec Pill test set, PatchCore scored **0.950 image AUROC** versus **0.917** for PaDiM. |
+| [**Tutor Scheduler**](https://github.com/BoonyasakR/CP213_165_LearnAndroid/tree/main/Project/Tutuor-app)<br><sub>Flutter · Firebase</sub> | Tutors set their weekly availability. Admins can then find someone who teaches the right subject and is free at the requested time. |
+| [**Reef Cycle**](https://github.com/BoonyasakR/Spark-hack-Prototype)<br><sub>Three.js</sub> | Explore a 3D design for an artificial reef block made from marine waste and chitosan. Built for SPARK HACK. |
+| [**Lab Inventory**](https://github.com/BoonyasakR/ProjectSE)<br><sub>Next.js · Supabase</sub> | Scan a bottle’s QR code and log the amount used. The app updates the remaining stock immediately. |
+| [**PinMe**](https://github.com/BoonyasakR/pinme-cp252)<br><sub>Node.js · JavaScript</sub> | Find nearby places, filter by category and schedule stops for a day trip. |
+
+<details>
+<summary><b>More projects</b></summary>
+
+- [**TrustScan**](https://github.com/BoonyasakR/trustscan) · A digital power of attorney prototype with simulated ThaiD sign-in.
+- [**Movie Recommender**](https://github.com/BoonyasakR/project-recommentmovie-data) · A Neo4j app that recommends films based on what viewers watch and like.
+
+</details>
 
 <p align="center"><img src="assets/theme/divider-ink.svg" width="100%" alt=""/></p>
 
